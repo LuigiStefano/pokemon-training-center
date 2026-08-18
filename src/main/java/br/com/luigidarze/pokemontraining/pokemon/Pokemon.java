@@ -5,7 +5,7 @@ import br.com.luigidarze.pokemontraining.exception.InvalidPokemonLevelException;
 
 public class Pokemon {
     private final  long id;
-    private final String species;
+    private String species;
     private String nickname;
     private int level;
     private int maxHp;
@@ -109,5 +109,9 @@ public class Pokemon {
         if (defense <= 0){
             throw new InvalidPokemonAttributeException("Erro - A Defesa deve ser maior que 0.");
         }
+    }
+
+    public void evolveTo(String newSpecies){
+        this.species = newSpecies;
     }
 }
