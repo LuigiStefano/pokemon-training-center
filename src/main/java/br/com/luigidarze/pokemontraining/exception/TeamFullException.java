@@ -1,0 +1,7 @@
+package br.com.luigidarze.pokemontraining.exception;
+
+public class TeamFullException extends RuntimeException {
+    public TeamFullException(String message) {
+        super(message);
+    }
+}
